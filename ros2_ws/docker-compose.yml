@@ -1,0 +1,21 @@
+services:
+  ros2:
+    build: .
+    image: balancer-ros2
+    container_name: balancer
+    volumes:
+      - ./src:/ws/src
+      - ./install:/ws/install
+      - ./build:/ws/build
+      - ./log:/ws/log
+    environment:
+      - ROS_DOMAIN_ID=0
+      - DISPLAY=${DISPLAY:-:0}
+    network_mode: host
+    stdin_open: true
+    tty: true
+    # For GUI (rviz2) on Linux host:
+    # volumes:
+    #   - /tmp/.X11-unix:/tmp/.X11-unix
+    # environment:
+    #   - DISPLAY=${DISPLAY}

@@ -1,0 +1,9 @@
+<library path="balancer_hardware">
+  <class name="balancer_hardware/BalancerHardwareInterface"
+         type="balancer_hardware::BalancerHardwareInterface"
+         base_class_type="hardware_interface::SystemInterface">
+    <description>
+      Hardware interface for self-balancing robot with JGA25-371 motors and MPU6050 IMU
+    </description>
+  </class>
+</library>

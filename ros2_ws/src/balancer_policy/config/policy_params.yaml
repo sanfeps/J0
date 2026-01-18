@@ -1,0 +1,15 @@
+policy_node:
+  ros__parameters:
+    # Path to exported ONNX model from Isaac Lab
+    model_path: ""  # Set via launch file or override
+
+    # Must match training: dt=1/120, decimation=2 -> 60Hz
+    inference_rate: 60.0
+
+    # Matches Isaac Lab JointEffortActionCfg scale=10.0
+    action_scale: 10.0
+
+    # Observation normalization stats from Isaac Lab (if used)
+    # Export from training: env.obs_rms.mean and env.obs_rms.var.sqrt()
+    obs_mean: []
+    obs_std: []
